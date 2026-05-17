@@ -1,0 +1,2152 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>이도현 도수치료 | Premium Rehabilitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600&family=Noto+Sans+KR:wght@300;400;500;700&family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0B1F3A;
+  --navy-mid: #1A3557;
+  --navy-light: #2B5080;
+  --accent: #C8A96E;
+  --accent-light: #E8D5B0;
+  --white: #FFFFFF;
+  --off-white: #F8F7F4;
+  --gray-100: #F2F1EE;
+  --gray-200: #E5E3DC;
+  --gray-400: #9B9890;
+  --gray-600: #6B6860;
+  --gray-800: #3A3835;
+  --text-primary: #1A1A1A;
+  --text-secondary: #5A5856;
+  --radius: 2px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --transition: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; font-size: 16px; }
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  color: var(--text-primary);
+  background: var(--white);
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* ─── NAV ─── */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  padding: 0 5%;
+  height: 72px;
+  display: flex; align-items: center; justify-content: space-between;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(11,31,58,0.08);
+  transition: var(--transition);
+}
+nav.scrolled {
+  height: 60px;
+  box-shadow: 0 2px 24px rgba(11,31,58,0.08);
+}
+.nav-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: var(--navy);
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+.nav-logo span { color: var(--accent); }
+.nav-links {
+  display: flex; gap: 2.5rem; list-style: none;
+}
+.nav-links a {
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+  letter-spacing: 0.05em;
+  transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--navy); }
+.nav-cta {
+  background: var(--navy);
+  color: var(--white) !important;
+  padding: 0.5rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-size: 0.82rem !important;
+  letter-spacing: 0.04em !important;
+  transition: background 0.2s !important;
+}
+.nav-cta:hover { background: var(--navy-light) !important; }
+.hamburger {
+  display: none;
+  flex-direction: column; gap: 5px; cursor: pointer; border: none; background: none; padding: 4px;
+}
+.hamburger span {
+  display: block; width: 24px; height: 1.5px; background: var(--navy); transition: var(--transition);
+}
+
+/* ─── HERO ─── */
+#hero {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 72px;
+  background: var(--white);
+  overflow: hidden;
+}
+.hero-left {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 6rem 5% 6rem 8%;
+}
+.hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+.hero-badge::before {
+  content: '';
+  display: block;
+  width: 32px; height: 1px;
+  background: var(--accent);
+}
+.hero-h1 {
+  font-family: 'Noto Serif KR', serif;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-weight: 300;
+  line-height: 1.35;
+  color: var(--navy);
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.01em;
+}
+.hero-h1 strong {
+  font-weight: 600;
+  display: block;
+  color: var(--navy);
+}
+.hero-sub {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  max-width: 440px;
+  margin-bottom: 3rem;
+}
+.hero-buttons {
+  display: flex; gap: 1rem; flex-wrap: wrap;
+}
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--navy);
+  color: var(--white);
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  transition: var(--transition);
+  border: 2px solid var(--navy);
+}
+.btn-primary:hover {
+  background: var(--navy-light);
+  border-color: var(--navy-light);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(11,31,58,0.2);
+}
+.btn-kakao {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #FEE500;
+  color: #3C1E1E;
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 2px solid #FEE500;
+  transition: var(--transition);
+}
+.btn-kakao:hover {
+  background: #F5DB00;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(254,229,0,0.4);
+}
+.hero-stats {
+  display: flex; gap: 2.5rem; margin-top: 3.5rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--gray-200);
+}
+.stat-item { text-align: left; }
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.2rem;
+  font-weight: 500;
+  color: var(--navy);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.78rem;
+  color: var(--gray-400);
+  margin-top: 4px;
+  letter-spacing: 0.05em;
+}
+.hero-right {
+  position: relative;
+  background: var(--navy);
+  overflow: hidden;
+}
+.hero-img-container {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-img-container img {
+  width: 100%; height: 100%; object-fit: cover;
+  opacity: 0.6;
+  filter: grayscale(20%);
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(135deg, rgba(11,31,58,0.4) 0%, rgba(11,31,58,0.1) 100%);
+}
+.hero-float-card {
+  position: absolute;
+  bottom: 10%; left: -40px;
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  box-shadow: 0 20px 60px rgba(11,31,58,0.2);
+  width: 200px;
+}
+.hero-float-title {
+  font-size: 0.7rem;
+  color: var(--gray-400);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+.hero-float-text {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--navy);
+}
+.hero-float-sub {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* ─── SECTIONS ─── */
+section { padding: 7rem 8%; }
+.section-tag {
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 1rem;
+}
+.section-tag::before {
+  content: '';
+  width: 28px; height: 1px;
+  background: var(--accent);
+}
+.section-title {
+  font-family: 'Noto Serif KR', serif;
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 300;
+  color: var(--navy);
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+.section-title strong { font-weight: 600; }
+.section-sub {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.9;
+  max-width: 520px;
+}
+
+/* ─── ABOUT ─── */
+#about {
+  background: var(--off-white);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  align-items: center;
+}
+.about-image-wrap {
+  position: relative;
+}
+.about-img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  display: block;
+}
+.about-img-placeholder {
+  width: 100%;
+  aspect-ratio: 3/4;
+  background: var(--navy);
+  border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+  flex-direction: column; gap: 12px;
+}
+.about-img-placeholder svg { opacity: 0.3; }
+.about-img-placeholder span { color: rgba(255,255,255,0.4); font-size: 0.8rem; }
+.about-badge-card {
+  position: absolute;
+  bottom: -24px; right: -24px;
+  background: var(--navy);
+  color: var(--white);
+  padding: 1.25rem 1.5rem;
+  border-radius: var(--radius-lg);
+  width: 180px;
+}
+.about-badge-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 2.4rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--accent);
+}
+.about-badge-label {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.6);
+  margin-top: 4px;
+}
+.about-content { padding: 2rem 0; }
+.certs-list {
+  display: flex; flex-direction: column; gap: 10px;
+  margin: 2rem 0;
+}
+.cert-item {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 16px;
+  background: var(--white);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--accent);
+}
+.cert-icon { font-size: 1.1rem; }
+.cert-text { font-size: 0.88rem; color: var(--text-primary); font-weight: 500; }
+.philosophy-box {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1.5rem 2rem;
+  border-radius: var(--radius-md);
+  margin-top: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+.philosophy-box::before {
+  content: '"';
+  position: absolute;
+  top: -10px; left: 12px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 5rem;
+  color: rgba(200,169,110,0.2);
+  line-height: 1;
+}
+.philosophy-box p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.85);
+  position: relative;
+}
+.specialties {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-top: 2rem;
+}
+.specialty-tag {
+  padding: 6px 14px;
+  background: var(--gray-100);
+  border: 1px solid var(--gray-200);
+  border-radius: 100px;
+  font-size: 0.8rem;
+  color: var(--navy);
+  font-weight: 500;
+}
+
+/* ─── SYMPTOMS ─── */
+#symptoms { background: var(--white); }
+.symptoms-header { margin-bottom: 4rem; }
+.symptoms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5px;
+  background: var(--gray-200);
+  border: 1.5px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.symptom-card {
+  background: var(--white);
+  padding: 2.5rem 2rem;
+  transition: var(--transition);
+  cursor: default;
+}
+.symptom-card:hover {
+  background: var(--navy);
+}
+.symptom-card:hover .symptom-icon-wrap { background: rgba(200,169,110,0.15); border-color: rgba(200,169,110,0.3); }
+.symptom-card:hover .symptom-icon { color: var(--accent); }
+.symptom-card:hover .symptom-name { color: var(--white); }
+.symptom-card:hover .symptom-desc { color: rgba(255,255,255,0.65); }
+.symptom-icon-wrap {
+  width: 52px; height: 52px;
+  background: var(--off-white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 1.25rem;
+  transition: var(--transition);
+}
+.symptom-icon { font-size: 1.5rem; transition: var(--transition); }
+.symptom-name {
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--navy);
+  margin-bottom: 0.5rem;
+  transition: var(--transition);
+}
+.symptom-desc {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  transition: var(--transition);
+}
+
+/* ─── PROCESS ─── */
+#process { background: var(--navy); padding: 7rem 8%; }
+#process .section-tag { color: var(--accent-light); }
+#process .section-tag::before { background: var(--accent-light); }
+#process .section-title { color: var(--white); }
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  margin-top: 4rem;
+  position: relative;
+}
+.process-steps::before {
+  content: '';
+  position: absolute;
+  top: 28px; left: 5%; right: 5%;
+  height: 1px;
+  background: rgba(200,169,110,0.2);
+  z-index: 0;
+}
+.process-step {
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center;
+  padding: 0 1rem;
+  position: relative;
+  z-index: 1;
+}
+.step-num-wrap {
+  width: 56px; height: 56px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(200,169,110,0.4);
+  display: flex; align-items: center; justify-content: center;
+  background: var(--navy);
+  margin-bottom: 1.25rem;
+  transition: var(--transition);
+}
+.step-num-wrap:hover { border-color: var(--accent); }
+.step-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--accent);
+}
+.step-icon { font-size: 1.4rem; margin-bottom: 8px; }
+.step-name {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 0.5rem;
+}
+.step-desc {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.5);
+  line-height: 1.6;
+}
+
+/* ─── REVIEWS ─── */
+#reviews { background: var(--off-white); }
+.reviews-header { margin-bottom: 3rem; }
+.reviews-scroll {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.review-card {
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  transition: var(--transition);
+}
+.review-card:hover {
+  border-color: var(--navy);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(11,31,58,0.1);
+}
+.review-stars { color: var(--accent); font-size: 0.9rem; letter-spacing: 2px; margin-bottom: 1rem; }
+.review-text {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+}
+.review-author {
+  display: flex; align-items: center; gap: 10px;
+  padding-top: 1rem;
+  border-top: 1px solid var(--gray-100);
+}
+.review-avatar {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: var(--navy);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.review-name { font-size: 0.85rem; font-weight: 500; color: var(--navy); }
+.review-meta { font-size: 0.75rem; color: var(--gray-400); }
+
+/* ─── GALLERY ─── */
+#gallery { background: var(--white); }
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(2, 260px);
+  gap: 12px;
+  margin-top: 3rem;
+}
+.gallery-item {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--navy);
+  position: relative;
+  cursor: pointer;
+}
+.gallery-item:nth-child(1) { grid-column: span 5; grid-row: span 2; }
+.gallery-item:nth-child(2) { grid-column: span 4; }
+.gallery-item:nth-child(3) { grid-column: span 3; }
+.gallery-item:nth-child(4) { grid-column: span 3; }
+.gallery-item:nth-child(5) { grid-column: span 4; }
+.gallery-placeholder {
+  width: 100%; height: 100%;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 8px;
+  background: var(--gray-100);
+}
+.gallery-icon { font-size: 2rem; opacity: 0.25; }
+.gallery-label { font-size: 0.75rem; color: var(--gray-400); }
+.gallery-overlay {
+  position: absolute; inset: 0;
+  background: rgba(11,31,58,0);
+  display: flex; align-items: center; justify-content: center;
+  transition: var(--transition);
+}
+.gallery-overlay-text {
+  color: var(--white);
+  font-size: 0.85rem;
+  font-weight: 500;
+  opacity: 0;
+  transition: var(--transition);
+}
+.gallery-item:hover .gallery-overlay { background: rgba(11,31,58,0.5); }
+.gallery-item:hover .gallery-overlay-text { opacity: 1; }
+
+/* ─── RESERVATION ─── */
+#reservation { background: var(--navy); padding: 7rem 8%; text-align: center; }
+#reservation .section-tag { justify-content: center; color: var(--accent-light); }
+#reservation .section-tag::before { background: var(--accent-light); }
+#reservation .section-title { color: var(--white); text-align: center; }
+#reservation .section-sub { color: rgba(255,255,255,0.6); text-align: center; margin: 0 auto 3rem; }
+.reservation-buttons {
+  display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+.btn-outline-white {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1.5px solid rgba(255,255,255,0.3);
+  color: var(--white);
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: var(--transition);
+}
+.btn-outline-white:hover {
+  border-color: var(--white);
+  background: rgba(255,255,255,0.08);
+}
+.btn-naver {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: #03C75A;
+  color: var(--white);
+  padding: 0.9rem 2rem;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1.5px solid #03C75A;
+  transition: var(--transition);
+}
+.btn-naver:hover {
+  background: #02A84C;
+  transform: translateY(-2px);
+}
+.contact-info-row {
+  display: flex; justify-content: center; gap: 3rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  flex-wrap: wrap;
+}
+.contact-info-item {
+  text-align: center;
+}
+.contact-info-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 6px;
+}
+.contact-info-value {
+  font-size: 1rem;
+  color: var(--white);
+  font-weight: 500;
+}
+
+/* ─── LOCATION ─── */
+#location { background: var(--off-white); }
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: start;
+  margin-top: 3rem;
+}
+.map-container {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background: var(--gray-200);
+  height: 380px;
+  display: flex; align-items: center; justify-content: center;
+  position: relative;
+}
+.map-placeholder {
+  width: 100%; height: 100%;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  gap: 12px;
+  color: var(--gray-400);
+}
+.map-pin { font-size: 2.5rem; }
+.map-text { font-size: 0.85rem; color: var(--gray-400); }
+.map-sub { font-size: 0.78rem; color: var(--gray-400); opacity: 0.7; }
+.location-info { padding: 1rem 0; }
+.info-block { margin-bottom: 2rem; }
+.info-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.info-value {
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  line-height: 1.7;
+}
+.hours-table { width: 100%; }
+.hours-table td {
+  padding: 5px 0;
+  font-size: 0.88rem;
+}
+.hours-table td:first-child { color: var(--text-secondary); }
+.hours-table td:last-child { text-align: right; font-weight: 500; color: var(--navy); }
+.parking-note {
+  display: flex; align-items: center; gap: 10px;
+  padding: 12px 16px;
+  background: var(--white);
+  border-radius: var(--radius-md);
+  border-left: 3px solid var(--accent);
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+/* ─── BLOG ─── */
+#blog { background: var(--white); }
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+.blog-card {
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: var(--transition);
+  cursor: pointer;
+  text-decoration: none;
+}
+.blog-card:hover {
+  border-color: var(--navy);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(11,31,58,0.1);
+}
+.blog-thumb {
+  height: 180px;
+  background: var(--gray-100);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem;
+  color: var(--gray-400);
+}
+.blog-content { padding: 1.5rem; }
+.blog-category {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.blog-title {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--navy);
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+.blog-date { font-size: 0.78rem; color: var(--gray-400); }
+.blog-more {
+  text-align: center;
+  margin-top: 2.5rem;
+}
+
+/* ─── FOOTER ─── */
+footer {
+  background: var(--gray-800);
+  color: rgba(255,255,255,0.6);
+  padding: 3rem 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.footer-logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--white);
+}
+.footer-logo span { color: var(--accent); }
+.footer-copy { font-size: 0.78rem; }
+
+/* ─── ADMIN ICON BTN ─── */
+.admin-icon-btn {
+  background: none;
+  border: 1.5px solid var(--gray-200);
+  border-radius: 50%;
+  width: 32px; height: 32px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer;
+  color: var(--gray-400);
+  transition: var(--transition);
+  padding: 0;
+}
+.admin-icon-btn:hover { border-color: var(--navy); color: var(--navy); background: var(--gray-100); }
+.admin-overlay { display: none; position: fixed; inset: 0; z-index: 9000; background: rgba(11,31,58,0.6); backdrop-filter: blur(6px); align-items: center; justify-content: center; }
+.admin-overlay.open { display: flex; }
+.admin-modal { background: var(--white); border-radius: var(--radius-lg); padding: 2.5rem; width: 380px; max-width: 90vw; box-shadow: 0 40px 80px rgba(11,31,58,0.25); position: relative; }
+.admin-modal-title { font-family: 'Noto Serif KR', serif; font-size: 1.2rem; font-weight: 600; color: var(--navy); margin-bottom: 0.4rem; }
+.admin-modal-sub { font-size: 0.8rem; color: var(--gray-400); margin-bottom: 1.75rem; }
+.admin-input { width: 100%; padding: 0.8rem 1rem; border: 1.5px solid var(--gray-200); border-radius: var(--radius-md); font-size: 0.9rem; font-family: inherit; outline: none; transition: border-color 0.2s; margin-bottom: 1rem; }
+.admin-input:focus { border-color: var(--navy); }
+.admin-login-btn { width: 100%; padding: 0.85rem; background: var(--navy); color: var(--white); border: none; border-radius: var(--radius-md); font-size: 0.9rem; font-weight: 500; font-family: inherit; cursor: pointer; transition: var(--transition); }
+.admin-login-btn:hover { background: var(--navy-light); }
+.admin-error { font-size: 0.8rem; color: #E24B4A; margin-top: 0.5rem; display: none; }
+.modal-close { position: absolute; top: 1rem; right: 1rem; background: none; border: none; cursor: pointer; color: var(--gray-400); font-size: 1.2rem; padding: 4px; transition: color 0.2s; }
+.modal-close:hover { color: var(--navy); }
+.admin-panel { display: none; position: fixed; top: 72px; right: 0; bottom: 0; z-index: 8000; width: 430px; background: var(--white); border-left: 1px solid var(--gray-200); overflow-y: auto; box-shadow: -8px 0 40px rgba(11,31,58,0.12); transform: translateX(100%); transition: transform 0.4s cubic-bezier(0.25,0.46,0.45,0.94); }
+.admin-panel.open { display: block; transform: translateX(0); }
+.admin-panel-header { background: var(--navy); color: var(--white); padding: 1.25rem 1.5rem; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 1; }
+.admin-panel-title { font-size: 0.9rem; font-weight: 500; letter-spacing: 0.05em; }
+.admin-panel-badge { font-size: 0.7rem; background: var(--accent); color: #1A1A1A; padding: 2px 8px; border-radius: 100px; font-weight: 500; }
+.panel-close { background: rgba(255,255,255,0.1); border: none; border-radius: 50%; width: 28px; height: 28px; display: flex; align-items: center; justify-content: center; cursor: pointer; color: var(--white); font-size: 1rem; transition: background 0.2s; }
+.panel-close:hover { background: rgba(255,255,255,0.2); }
+.admin-tabs { display: flex; border-bottom: 1px solid var(--gray-200); background: var(--off-white); overflow-x: auto; }
+.admin-tab { flex: 1; min-width: 60px; padding: 0.75rem 0.4rem; font-size: 0.72rem; font-weight: 500; color: var(--gray-400); background: none; border: none; cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.2s; font-family: inherit; white-space: nowrap; }
+.admin-tab.active { color: var(--navy); border-bottom-color: var(--navy); background: var(--white); }
+.admin-tab-content { display: none; padding: 1.25rem; }
+.admin-tab-content.active { display: block; }
+.field-group { margin-bottom: 1.1rem; }
+.field-label { font-size: 0.72rem; font-weight: 500; color: var(--text-secondary); letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 5px; display: block; }
+.field-input { width: 100%; padding: 0.6rem 0.8rem; border: 1.5px solid var(--gray-200); border-radius: var(--radius-md); font-size: 0.84rem; font-family: inherit; outline: none; transition: border-color 0.2s; color: var(--text-primary); background: var(--white); resize: vertical; }
+.field-input:focus { border-color: var(--navy); }
+.field-section-title { font-size: 0.82rem; font-weight: 600; color: var(--navy); margin: 1.4rem 0 0.9rem; padding-bottom: 0.5rem; border-bottom: 1px solid var(--gray-100); }
+.save-btn { width: 100%; padding: 0.8rem; background: var(--navy); color: var(--white); border: none; border-radius: var(--radius-md); font-size: 0.88rem; font-weight: 500; font-family: inherit; cursor: pointer; transition: var(--transition); margin-top: 0.5rem; }
+.save-btn:hover { background: var(--navy-light); }
+.save-toast { display: none; background: #0F6E56; color: var(--white); padding: 0.6rem 1rem; border-radius: var(--radius-md); font-size: 0.82rem; text-align: center; margin-top: 0.75rem; }
+.img-upload-area { border: 2px dashed var(--gray-200); border-radius: var(--radius-md); padding: 1.25rem; text-align: center; cursor: pointer; transition: border-color 0.2s; position: relative; overflow: hidden; margin-bottom: 8px; }
+.img-upload-area:hover { border-color: var(--navy); }
+.img-upload-area input[type=file] { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.img-upload-icon { font-size: 1.5rem; margin-bottom: 4px; }
+.img-upload-text { font-size: 0.78rem; color: var(--gray-400); }
+.img-preview { width: 100%; max-height: 130px; object-fit: cover; border-radius: var(--radius-md); margin-top: 6px; display: none; border: 1px solid var(--gray-200); }
+.gallery-slot { display: flex; align-items: center; gap: 8px; padding: 8px 10px; background: var(--off-white); border-radius: var(--radius-md); margin-bottom: 6px; border: 1px solid var(--gray-200); }
+.gallery-slot-label { font-size: 0.78rem; color: var(--text-secondary); flex: 1; }
+.gallery-slot-preview { width: 44px; height: 32px; object-fit: cover; border-radius: 4px; display: none; border: 1px solid var(--gray-200); }
+.gallery-slot-btn { font-size: 0.72rem; padding: 4px 8px; background: var(--navy); color: var(--white); border: none; border-radius: 4px; cursor: pointer; font-family: inherit; transition: background 0.2s; }
+.gallery-slot-btn:hover { background: var(--navy-light); }
+.review-admin-card { background: var(--off-white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 1rem; margin-bottom: 1rem; }
+.blog-admin-card { background: var(--off-white); border: 1px solid var(--gray-200); border-radius: var(--radius-md); padding: 1rem; margin-bottom: 1rem; }
+.logout-btn { width: 100%; padding: 0.65rem; background: none; color: #E24B4A; border: 1.5px solid #E24B4A; border-radius: var(--radius-md); font-size: 0.82rem; font-weight: 500; font-family: inherit; cursor: pointer; transition: all 0.2s; margin-top: 1.5rem; }
+.logout-btn:hover { background: #FCEBEB; }
+.admin-mode-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 7000; background: var(--navy); color: rgba(255,255,255,0.7); font-size: 0.75rem; text-align: center; padding: 5px; letter-spacing: 0.05em; }
+.admin-mode-bar.active { display: block; }
+.del-btn { font-size: 0.7rem; padding: 3px 8px; background: none; color: #E24B4A; border: 1px solid #E24B4A; border-radius: 4px; cursor: pointer; font-family: inherit; float: right; }
+.add-btn { width: 100%; padding: 0.6rem; background: none; color: var(--navy); border: 1.5px dashed var(--navy); border-radius: var(--radius-md); font-size: 0.82rem; font-weight: 500; font-family: inherit; cursor: pointer; transition: all 0.2s; margin-top: 0.5rem; }
+.add-btn:hover { background: var(--off-white); }
+
+/* ─── SCROLL ANIMATIONS ─── */
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.fade-in-delay-1 { transition-delay: 0.1s; }
+.fade-in-delay-2 { transition-delay: 0.2s; }
+.fade-in-delay-3 { transition-delay: 0.3s; }
+.fade-in-delay-4 { transition-delay: 0.4s; }
+
+/* ─── MOBILE ─── */
+@media (max-width: 900px) {
+  nav { padding: 0 5%; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+  .mobile-menu {
+    display: none;
+    position: fixed; top: 72px; left: 0; right: 0;
+    background: var(--white);
+    border-bottom: 1px solid var(--gray-200);
+    padding: 1.5rem 5%;
+    z-index: 999;
+    flex-direction: column; gap: 1.25rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--gray-100);
+  }
+  #hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .hero-left { padding: 4rem 5% 3rem; }
+  .hero-right { height: 55vw; min-height: 260px; }
+  .hero-float-card { display: none; }
+  #about { grid-template-columns: 1fr; gap: 2rem; }
+  .about-badge-card { right: 0; bottom: -16px; }
+  .symptoms-grid { grid-template-columns: repeat(2, 1fr); }
+  .process-steps { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .process-steps::before { display: none; }
+  .reviews-scroll { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+  .gallery-item { grid-column: span 1 !important; grid-row: span 1 !important; height: 180px; }
+  .location-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  section { padding: 4rem 5%; }
+  #about { padding: 4rem 5%; }
+  #process { padding: 4rem 5%; }
+  #reservation { padding: 4rem 5%; }
+  .contact-info-row { gap: 1.5rem; }
+}
+@media (max-width: 600px) {
+  .symptoms-grid { grid-template-columns: 1fr; }
+  .hero-stats { gap: 1.5rem; }
+  .stat-num { font-size: 1.8rem; }
+  .process-steps { grid-template-columns: 1fr; }
+  footer { flex-direction: column; text-align: center; }
+  .hero-buttons { flex-direction: column; }
+  .btn-primary, .btn-kakao { text-align: center; justify-content: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">이도현<span>.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">치료사 소개</a></li>
+    <li><a href="#symptoms">치료 증상</a></li>
+    <li><a href="#process">치료 과정</a></li>
+    <li><a href="#reviews">후기</a></li>
+    <li><a href="#reservation" class="nav-cta">예약하기</a></li>
+    <li>
+      <button onclick="openAdminLogin()" class="admin-icon-btn" title="관리자" aria-label="관리자 로그인">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+          <circle cx="18" cy="7" r="3" fill="currentColor" stroke="none" style="fill:#C8A96E"/>
+          <path d="M16.5 7l1 1 2-2" stroke="white" stroke-width="1.5"/>
+        </svg>
+      </button>
+    </li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="메뉴">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMobile()">치료사 소개</a>
+  <a href="#symptoms" onclick="closeMobile()">치료 가능 증상</a>
+  <a href="#process" onclick="closeMobile()">치료 과정</a>
+  <a href="#reviews" onclick="closeMobile()">후기</a>
+  <a href="#gallery" onclick="closeMobile()">공간 소개</a>
+  <a href="#reservation" onclick="closeMobile()">예약 및 문의</a>
+  <a href="#location" onclick="closeMobile()">위치 안내</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-badge">Premium Rehabilitation</div>
+    <h1 class="hero-h1">
+      당신의 몸이<br>
+      <strong>회복되는 것을 넘어<br>더 강해집니다</strong>
+    </h1>
+    <p class="hero-sub">
+      단순한 통증 완화가 아닌, 근본적인 원인을 분석하고<br>
+      당신만을 위한 맞춤 도수치료로 진정한 회복을 경험하세요.
+    </p>
+    <div class="hero-buttons">
+      <a href="#reservation" class="btn-primary">
+        📅 지금 예약하기
+      </a>
+      <a href="https://open.kakao.com/" class="btn-kakao" target="_blank">
+        💬 카카오톡 상담
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">8+</div>
+        <div class="stat-label">임상 경력</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">2,000+</div>
+        <div class="stat-label">누적 치료 건수</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">98%</div>
+        <div class="stat-label">고객 만족도</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-container">
+      <div style="width:100%;height:100%;background:linear-gradient(160deg, #1A3557 0%, #0B1F3A 100%);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:16px;">
+        <div style="width:100px;height:100px;border:2px solid rgba(200,169,110,0.3);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:3rem;">🏥</div>
+        <p style="color:rgba(255,255,255,0.3);font-size:0.8rem;letter-spacing:0.1em;">치료 현장 이미지</p>
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-float-card">
+      <div class="hero-float-title">오늘의 예약</div>
+      <div class="hero-float-text">이도현 치료사</div>
+      <div class="hero-float-sub">도수치료 · 60분</div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-image-wrap fade-in">
+    <div class="about-img-placeholder">
+      <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+        <circle cx="30" cy="20" r="12" stroke="white" stroke-width="1.5"/>
+        <path d="M8 52c0-12 9-20 22-20s22 8 22 20" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span>치료사 프로필 이미지</span>
+    </div>
+    <div class="about-badge-card">
+      <div class="about-badge-num">8+</div>
+      <div class="about-badge-label">Years of<br>Experience</div>
+    </div>
+  </div>
+
+  <div class="about-content">
+    <div class="section-tag fade-in">About Therapist</div>
+    <h2 class="section-title fade-in">
+      이도현 치료사를<br>
+      <strong>소개합니다</strong>
+    </h2>
+
+    <div class="certs-list fade-in fade-in-delay-1">
+      <div class="cert-item">
+        <span class="cert-icon">🏅</span>
+        <span class="cert-text">물리치료사 국가면허증</span>
+      </div>
+      <div class="cert-item">
+        <span class="cert-icon">🎓</span>
+        <span class="cert-text">도수치료 전문가 자격증</span>
+      </div>
+      <div class="cert-item">
+        <span class="cert-icon">📜</span>
+        <span class="cert-text">스포츠재활 전문가 과정 수료</span>
+      </div>
+      <div class="cert-item">
+        <span class="cert-icon">🏥</span>
+        <span class="cert-text">대학병원 재활센터 8년 경력</span>
+      </div>
+    </div>
+
+    <div class="philosophy-box fade-in fade-in-delay-2">
+      <p>
+        저는 통증의 표면이 아닌 근본 원인을 찾습니다. 잘못된 체형과 움직임 패턴이 쌓여 만들어진 불균형을 바로잡고, 당신의 몸이 스스로 치유하는 힘을 되찾도록 돕는 것이 저의 치료 철학입니다.
+      </p>
+    </div>
+
+    <div class="specialties fade-in fade-in-delay-3">
+      <span class="specialty-tag">체형 교정</span>
+      <span class="specialty-tag">스포츠 재활</span>
+      <span class="specialty-tag">근막 이완</span>
+      <span class="specialty-tag">관절 가동술</span>
+      <span class="specialty-tag">운동치료</span>
+      <span class="specialty-tag">통증 관리</span>
+    </div>
+  </div>
+</section>
+
+<!-- SYMPTOMS -->
+<section id="symptoms">
+  <div class="symptoms-header">
+    <div class="section-tag fade-in">Treatment Areas</div>
+    <h2 class="section-title fade-in">치료 가능 <strong>증상</strong></h2>
+    <p class="section-sub fade-in">다양한 근골격계 문제를 정확하게 평가하고, 맞춤화된 도수치료로 근본적인 해결책을 제시합니다.</p>
+  </div>
+
+  <div class="symptoms-grid fade-in">
+    <div class="symptom-card">
+      <div class="symptom-icon-wrap"><span class="symptom-icon">🦒</span></div>
+      <div class="symptom-name">거북목 증후군</div>
+      <div class="symptom-desc">장시간 스마트폰·컴퓨터 사용으로 앞으로 쏠린 목과 두통, 어깨 긴장을 교정합니다.</div>
+    </div>
+    <div class="symptom-card">
+      <div class="symptom-icon-wrap"><span class="symptom-icon">🔴</span></div>
+      <div class="symptom-name">허리 통증</div>
+      <div class="symptom-desc">급·만성 요통, 추간판 탈출증(디스크), 척추관 협착증까지 체계적으로 접근합니다.</div>
+    </div>
+    <div class="symptom-card">
+      <div class="symptom-icon-wrap"><span class="symptom-icon">⚖️</span></div>
+      <div class="symptom-name">골반 교정</div>
+      <div class="symptom-desc">좌우 불균형한 골반 틀어짐을 바로잡아 하지 통증과 보행 문제를 개선합니다.</div>
+    </div>
+    <div class="symptom-card">
+      <div class="symptom-icon-wrap"><span class="symptom-icon">🔄</span></div>
+      <div class="symptom-name">라운드 숄더</div>
+      <div class="symptom-desc">굽은 어깨와 어깨 충돌 증후군, 회전근개 문제를 전문적으로 치료합니다.</div>
+    </div>
+    <div class="symptom-card">
+      <div class="symptom-icon-wrap"><span class="symptom-icon">🧍</span></div>
+      <div class="symptom-name">체형 교정</div>
+      <div class="symptom-desc">전신 자세 분석을 통해 머리부터 발끝까지 균형 잡힌 체형으로 만들어 드립니다.</div>
+    </div>
+    <div class="symptom-card">
+      <div class="symptom-icon-wrap"><span class="symptom-icon">🏃</span></div>
+      <div class="symptom-name">스포츠 재활</div>
+      <div class="symptom-desc">운동 중 발생한 부상 회복과 재발 방지, 퍼포먼스 향상을 위한 재활 프로그램을 제공합니다.</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div style="text-align:center;">
+    <div class="section-tag" style="justify-content:center;">Treatment Process</div>
+    <h2 class="section-title" style="color:var(--white);">체계적인 <strong style="color:var(--accent);">치료 과정</strong></h2>
+    <p class="section-sub fade-in" style="color:rgba(255,255,255,0.55);margin:0 auto;">처음 방문부터 치료 완료까지 — 과학적이고 개인화된 과정으로 진행됩니다.</p>
+  </div>
+
+  <div class="process-steps">
+    <div class="process-step fade-in fade-in-delay-1">
+      <div class="step-num-wrap"><span class="step-num">01</span></div>
+      <div class="step-icon">🗣️</div>
+      <div class="step-name">초기 상담</div>
+      <div class="step-desc">증상 히스토리, 생활 습관, 통증 패턴을 심층 파악합니다.</div>
+    </div>
+    <div class="process-step fade-in fade-in-delay-2">
+      <div class="step-num-wrap"><span class="step-num">02</span></div>
+      <div class="step-icon">📐</div>
+      <div class="step-name">체형 분석</div>
+      <div class="step-desc">전신 자세와 불균형을 정밀하게 측정하고 기록합니다.</div>
+    </div>
+    <div class="process-step fade-in fade-in-delay-3">
+      <div class="step-num-wrap"><span class="step-num">03</span></div>
+      <div class="step-icon">🔍</div>
+      <div class="step-name">움직임 평가</div>
+      <div class="step-desc">기능적 움직임 검사로 약화된 부위를 찾아냅니다.</div>
+    </div>
+    <div class="process-step fade-in fade-in-delay-4">
+      <div class="step-num-wrap"><span class="step-num">04</span></div>
+      <div class="step-icon">🤝</div>
+      <div class="step-name">맞춤 치료</div>
+      <div class="step-desc">1:1 전담 도수치료로 근본 원인을 직접 해결합니다.</div>
+    </div>
+    <div class="process-step fade-in fade-in-delay-4">
+      <div class="step-num-wrap"><span class="step-num">05</span></div>
+      <div class="step-icon">📋</div>
+      <div class="step-name">운동 가이드</div>
+      <div class="step-desc">재발 방지를 위한 맞춤 홈 운동 프로그램을 제공합니다.</div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="reviews-header">
+    <div class="section-tag fade-in">Real Reviews</div>
+    <h2 class="section-title fade-in">실제 환자분들의 <strong>후기</strong></h2>
+  </div>
+
+  <div class="reviews-scroll">
+    <div class="review-card fade-in fade-in-delay-1">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">
+        "3년 동안 고생하던 거북목과 만성 두통이 5회 치료 만에 확연히 줄었어요. 단순히 마사지가 아니라 왜 이렇게 됐는지 설명해주시고 치료해주셔서 신뢰가 갔습니다."
+      </p>
+      <div class="review-author">
+        <div class="review-avatar">김</div>
+        <div>
+          <div class="review-name">김○○ 님</div>
+          <div class="review-meta">거북목 · 3회기 완료</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card fade-in fade-in-delay-2">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">
+        "마라톤 중 부상으로 무릎을 다쳤는데, 수술 없이 재활로 회복할 수 있을지 걱정됐어요. 덕분에 3개월 만에 다시 완주할 수 있게 됐습니다. 정말 감사합니다!"
+      </p>
+      <div class="review-author">
+        <div class="review-avatar">이</div>
+        <div>
+          <div class="review-name">이○○ 님</div>
+          <div class="review-meta">스포츠재활 · 무릎 부상</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card fade-in fade-in-delay-3">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">
+        "출산 후 골반이 틀어져 걷는 것도 힘들었는데, 이도현 선생님 덕분에 일상이 돌아왔어요. 꼼꼼한 설명과 따뜻한 치료가 인상적이었습니다."
+      </p>
+      <div class="review-author">
+        <div class="review-avatar">박</div>
+        <div>
+          <div class="review-name">박○○ 님</div>
+          <div class="review-meta">골반 교정 · 산후 재활</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card fade-in fade-in-delay-1">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">
+        "직장인인데 하루 종일 앉아서 일하다 보니 허리가 너무 아팠어요. 치료 후 자세 교정 운동도 알려주셔서 지금은 혼자서도 관리할 수 있게 됐습니다."
+      </p>
+      <div class="review-author">
+        <div class="review-avatar">최</div>
+        <div>
+          <div class="review-name">최○○ 님</div>
+          <div class="review-meta">허리 통증 · 체형 교정</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card fade-in fade-in-delay-2">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">
+        "라운드숄더가 심해서 어깨가 항상 뭉쳐있었는데, 치료 받은 날은 정말 날아갈 것 같이 가벼웠어요. 주변에 다 소개하고 싶은 곳입니다."
+      </p>
+      <div class="review-author">
+        <div class="review-avatar">정</div>
+        <div>
+          <div class="review-name">정○○ 님</div>
+          <div class="review-meta">라운드숄더 · 어깨 통증</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card fade-in fade-in-delay-3">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">
+        "치료 전 충분히 상담해주시고, 제 몸 상태를 아주 자세히 설명해 주셔서 믿음이 갔어요. 치료 효과도 확실하고 공간도 청결해서 계속 방문할 것 같아요."
+      </p>
+      <div class="review-author">
+        <div class="review-avatar">강</div>
+        <div>
+          <div class="review-name">강○○ 님</div>
+          <div class="review-meta">전체 체형 교정</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="symptoms-header">
+    <div class="section-tag fade-in">Our Space</div>
+    <h2 class="section-title fade-in">치료 <strong>공간 소개</strong></h2>
+    <p class="section-sub fade-in">쾌적하고 안전한 환경에서 치료에만 집중할 수 있도록 설계된 프리미엄 치료 공간입니다.</p>
+  </div>
+  <div class="gallery-grid fade-in">
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">🏥</div>
+        <div class="gallery-label">메인 치료실</div>
+      </div>
+      <div class="gallery-overlay"><span class="gallery-overlay-text">메인 치료실</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">🛋️</div>
+        <div class="gallery-label">상담 공간</div>
+      </div>
+      <div class="gallery-overlay"><span class="gallery-overlay-text">상담 공간</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">⚙️</div>
+        <div class="gallery-label">재활 기구</div>
+      </div>
+      <div class="gallery-overlay"><span class="gallery-overlay-text">재활 기구</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">🪞</div>
+        <div class="gallery-label">체형 분석실</div>
+      </div>
+      <div class="gallery-overlay"><span class="gallery-overlay-text">체형 분석실</span></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder">
+        <div class="gallery-icon">🏋️</div>
+        <div class="gallery-label">운동치료실</div>
+      </div>
+      <div class="gallery-overlay"><span class="gallery-overlay-text">운동치료실</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVATION -->
+<section id="reservation">
+  <div class="section-tag">Reservation & Contact</div>
+  <h2 class="section-title">예약 및 <strong style="color:var(--accent);">문의하기</strong></h2>
+  <p class="section-sub">빠른 상담과 예약으로 회복의 첫 걸음을 시작하세요. 친절하게 안내드립니다.</p>
+  <div class="reservation-buttons">
+    <a href="tel:010-0000-0000" class="btn-primary" style="background:var(--accent);border-color:var(--accent);color:#1A1A1A;">
+      📞 전화 예약
+    </a>
+    <a href="https://open.kakao.com/" class="btn-kakao" target="_blank">
+      💬 카카오톡 상담
+    </a>
+    <a href="https://booking.naver.com/" class="btn-naver" target="_blank">
+      🟢 네이버 예약
+    </a>
+    <a href="#contact" class="btn-outline-white">
+      ✉️ 문의하기
+    </a>
+  </div>
+  <div class="contact-info-row">
+    <div class="contact-info-item">
+      <div class="contact-info-label">전화번호</div>
+      <div class="contact-info-value">010-0000-0000</div>
+    </div>
+    <div class="contact-info-item">
+      <div class="contact-info-label">카카오톡 ID</div>
+      <div class="contact-info-value">@이도현도수치료</div>
+    </div>
+    <div class="contact-info-item">
+      <div class="contact-info-label">운영 시간</div>
+      <div class="contact-info-value">평일 09:00 – 19:00</div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <div class="symptoms-header">
+    <div class="section-tag fade-in">Location</div>
+    <h2 class="section-title fade-in">위치 <strong>안내</strong></h2>
+  </div>
+  <div class="location-grid">
+    <div class="map-container fade-in">
+      <div class="map-placeholder">
+        <div class="map-pin">📍</div>
+        <div class="map-text">지도를 불러오는 중</div>
+        <div class="map-sub">실제 주소를 입력하시면 네이버/카카오 지도로 연동됩니다</div>
+      </div>
+    </div>
+    <div class="location-info fade-in fade-in-delay-1">
+      <div class="info-block">
+        <div class="info-label">주소</div>
+        <div class="info-value">서울특별시 OO구 OO동 OO빌딩 O층<br><span style="color:var(--gray-400);font-size:0.82rem;">OO역 O번 출구에서 도보 3분</span></div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">운영 시간</div>
+        <table class="hours-table">
+          <tr><td>월 – 금</td><td>09:00 – 19:00</td></tr>
+          <tr><td>토요일</td><td>09:00 – 15:00</td></tr>
+          <tr><td>일요일 / 공휴일</td><td>휴진</td></tr>
+        </table>
+      </div>
+      <div class="info-block">
+        <div class="info-label">주차 안내</div>
+        <div class="parking-note">
+          🚗 건물 내 주차장 이용 가능 (1시간 무료 제공)
+        </div>
+      </div>
+      <div class="info-block">
+        <div class="info-label">연락처</div>
+        <div class="info-value">010-0000-0000</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="symptoms-header">
+    <div class="section-tag fade-in">Health Blog</div>
+    <h2 class="section-title fade-in">건강 <strong>정보 콘텐츠</strong></h2>
+    <p class="section-sub fade-in">전문 치료사가 직접 작성하는 신뢰할 수 있는 건강 정보와 운동 가이드를 만나보세요.</p>
+  </div>
+  <div class="blog-grid">
+    <a class="blog-card fade-in fade-in-delay-1" href="#" onclick="return false;">
+      <div class="blog-thumb">🦒</div>
+      <div class="blog-content">
+        <div class="blog-category">체형 교정</div>
+        <div class="blog-title">거북목, 스트레칭만으로 고칠 수 있을까? 도수치료가 필요한 순간</div>
+        <div class="blog-date">2025. 05. 10</div>
+      </div>
+    </a>
+    <a class="blog-card fade-in fade-in-delay-2" href="#" onclick="return false;">
+      <div class="blog-thumb">🔴</div>
+      <div class="blog-content">
+        <div class="blog-category">허리 통증</div>
+        <div class="blog-title">앉아서 일하는 직장인을 위한 허리 통증 예방 5가지 습관</div>
+        <div class="blog-date">2025. 05. 03</div>
+      </div>
+    </a>
+    <a class="blog-card fade-in fade-in-delay-3" href="#" onclick="return false;">
+      <div class="blog-thumb">🏃</div>
+      <div class="blog-content">
+        <div class="blog-category">스포츠 재활</div>
+        <div class="blog-title">운동 후 근육통과 부상 통증, 어떻게 구분하나요?</div>
+        <div class="blog-date">2025. 04. 28</div>
+      </div>
+    </a>
+  </div>
+  <div class="blog-more">
+    <a href="#" class="btn-primary" onclick="return false;" style="display:inline-flex;">
+      더 많은 글 보기 →
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">이도현<span>.</span></div>
+  <div class="footer-copy">© 2025 이도현 도수치료. All rights reserved.</div>
+  <div style="font-size:0.78rem;">
+    <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;margin-right:1rem;">개인정보처리방침</a>
+    <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;">이용약관</a>
+  </div>
+</footer>
+
+<!-- ADMIN MODE BAR -->
+<div class="admin-mode-bar" id="adminModeBar">⚙️ 관리자 모드 활성화 중 — 변경사항은 저장 버튼을 눌러야 반영됩니다</div>
+
+<!-- ADMIN LOGIN MODAL -->
+<div class="admin-overlay" id="adminOverlay">
+  <div class="admin-modal">
+    <button class="modal-close" onclick="closeAdminLogin()">✕</button>
+    <div style="font-size:2rem;margin-bottom:0.75rem;">🔐</div>
+    <div class="admin-modal-title">관리자 로그인</div>
+    <div class="admin-modal-sub">홈페이지 콘텐츠를 수정하려면 비밀번호를 입력하세요.</div>
+    <input type="password" class="admin-input" id="adminPwInput" placeholder="비밀번호 입력" onkeydown="if(event.key==='Enter')doAdminLogin()">
+    <button class="admin-login-btn" onclick="doAdminLogin()">로그인</button>
+    <div class="admin-error" id="adminError">⚠️ 비밀번호가 올바르지 않습니다.</div>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div class="admin-panel" id="adminPanel">
+  <div class="admin-panel-header">
+    <div>
+      <div class="admin-panel-title">관리자 패널</div>
+      <div style="font-size:0.7rem;color:rgba(255,255,255,0.5);margin-top:2px;">이도현 도수치료</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span class="admin-panel-badge">ADMIN</span>
+      <button class="panel-close" onclick="closeAdminPanel()">✕</button>
+    </div>
+  </div>
+
+  <div class="admin-tabs">
+    <button class="admin-tab active" onclick="switchTab('tab-hero')">🏠 메인</button>
+    <button class="admin-tab" onclick="switchTab('tab-about')">👤 소개</button>
+    <button class="admin-tab" onclick="switchTab('tab-images')">🖼 이미지</button>
+    <button class="admin-tab" onclick="switchTab('tab-reviews')">⭐ 후기</button>
+    <button class="admin-tab" onclick="switchTab('tab-blog')">📝 블로그</button>
+    <button class="admin-tab" onclick="switchTab('tab-contact')">📞 연락처</button>
+  </div>
+
+  <!-- TAB: 메인 히어로 -->
+  <div class="admin-tab-content active" id="tab-hero">
+    <div class="field-section-title">🏠 메인 히어로 섹션</div>
+    <div class="field-group">
+      <label class="field-label">배지 문구</label>
+      <input class="field-input" id="f-badge" value="Premium Rehabilitation">
+    </div>
+    <div class="field-group">
+      <label class="field-label">메인 제목 (첫줄)</label>
+      <input class="field-input" id="f-h1-line1" value="당신의 몸이">
+    </div>
+    <div class="field-group">
+      <label class="field-label">메인 제목 (굵은 줄)</label>
+      <textarea class="field-input" id="f-h1-strong" rows="2">회복되는 것을 넘어
+더 강해집니다</textarea>
+    </div>
+    <div class="field-group">
+      <label class="field-label">서브 문구</label>
+      <textarea class="field-input" id="f-hero-sub" rows="3">단순한 통증 완화가 아닌, 근본적인 원인을 분석하고
+당신만을 위한 맞춤 도수치료로 진정한 회복을 경험하세요.</textarea>
+    </div>
+    <div class="field-section-title">📊 통계 수치</div>
+    <div class="field-group">
+      <label class="field-label">경력 (예: 8+)</label>
+      <input class="field-input" id="f-stat1" value="8+">
+    </div>
+    <div class="field-group">
+      <label class="field-label">누적 치료 건수 (예: 2,000+)</label>
+      <input class="field-input" id="f-stat2" value="2,000+">
+    </div>
+    <div class="field-group">
+      <label class="field-label">고객 만족도 (예: 98%)</label>
+      <input class="field-input" id="f-stat3" value="98%">
+    </div>
+    <button class="save-btn" onclick="saveHero()">💾 메인 섹션 저장</button>
+    <div class="save-toast" id="toast-hero">✅ 저장되었습니다!</div>
+  </div>
+
+  <!-- TAB: 소개 -->
+  <div class="admin-tab-content" id="tab-about">
+    <div class="field-section-title">👤 치료사 소개</div>
+    <div class="field-group">
+      <label class="field-label">치료 철학 문구</label>
+      <textarea class="field-input" id="f-philosophy" rows="4">저는 통증의 표면이 아닌 근본 원인을 찾습니다. 잘못된 체형과 움직임 패턴이 쌓여 만들어진 불균형을 바로잡고, 당신의 몸이 스스로 치유하는 힘을 되찾도록 돕는 것이 저의 치료 철학입니다.</textarea>
+    </div>
+    <div class="field-section-title">🏅 자격증 / 경력</div>
+    <div id="certs-admin-list"></div>
+    <button class="add-btn" onclick="addCert()">+ 자격증/경력 추가</button>
+    <div class="field-section-title">🏷 전문 분야 태그</div>
+    <div class="field-group">
+      <label class="field-label">태그 (쉼표로 구분)</label>
+      <input class="field-input" id="f-specialties" value="체형 교정,스포츠 재활,근막 이완,관절 가동술,운동치료,통증 관리">
+    </div>
+    <button class="save-btn" onclick="saveAbout()">💾 소개 섹션 저장</button>
+    <div class="save-toast" id="toast-about">✅ 저장되었습니다!</div>
+  </div>
+
+  <!-- TAB: 이미지 -->
+  <div class="admin-tab-content" id="tab-images">
+    <div class="field-section-title">🖼 이미지 업로드</div>
+    <div class="field-group">
+      <label class="field-label">히어로 배경 이미지</label>
+      <div class="img-upload-area" onclick="triggerUpload('upload-hero')">
+        <input type="file" id="upload-hero" accept="image/*" onchange="handleImgUpload(this,'hero-img','prev-hero')">
+        <div class="img-upload-icon">🖼</div>
+        <div class="img-upload-text">클릭하여 이미지 선택<br><span style="color:var(--gray-400);font-size:0.7rem;">JPG, PNG, WEBP 지원</span></div>
+      </div>
+      <img class="img-preview" id="prev-hero">
+    </div>
+    <div class="field-group">
+      <label class="field-label">치료사 프로필 이미지</label>
+      <div class="img-upload-area" onclick="triggerUpload('upload-profile')">
+        <input type="file" id="upload-profile" accept="image/*" onchange="handleImgUpload(this,'profile-img','prev-profile')">
+        <div class="img-upload-icon">👤</div>
+        <div class="img-upload-text">클릭하여 이미지 선택</div>
+      </div>
+      <img class="img-preview" id="prev-profile">
+    </div>
+    <div class="field-section-title">🏥 공간 갤러리 이미지 (5장)</div>
+    <div id="gallery-slots-admin">
+      <div class="gallery-slot"><span class="gallery-slot-label">① 메인 치료실</span><img class="gallery-slot-preview" id="gp-0"><button class="gallery-slot-btn" onclick="triggerUpload('gu-0')">업로드</button><input type="file" id="gu-0" accept="image/*" style="display:none" onchange="handleGalleryUpload(this,0)"></div>
+      <div class="gallery-slot"><span class="gallery-slot-label">② 상담 공간</span><img class="gallery-slot-preview" id="gp-1"><button class="gallery-slot-btn" onclick="triggerUpload('gu-1')">업로드</button><input type="file" id="gu-1" accept="image/*" style="display:none" onchange="handleGalleryUpload(this,1)"></div>
+      <div class="gallery-slot"><span class="gallery-slot-label">③ 재활 기구</span><img class="gallery-slot-preview" id="gp-2"><button class="gallery-slot-btn" onclick="triggerUpload('gu-2')">업로드</button><input type="file" id="gu-2" accept="image/*" style="display:none" onchange="handleGalleryUpload(this,2)"></div>
+      <div class="gallery-slot"><span class="gallery-slot-label">④ 체형 분석실</span><img class="gallery-slot-preview" id="gp-3"><button class="gallery-slot-btn" onclick="triggerUpload('gu-3')">업로드</button><input type="file" id="gu-3" accept="image/*" style="display:none" onchange="handleGalleryUpload(this,3)"></div>
+      <div class="gallery-slot"><span class="gallery-slot-label">⑤ 운동치료실</span><img class="gallery-slot-preview" id="gp-4"><button class="gallery-slot-btn" onclick="triggerUpload('gu-4')">업로드</button><input type="file" id="gu-4" accept="image/*" style="display:none" onchange="handleGalleryUpload(this,4)"></div>
+    </div>
+    <div style="margin-top:1rem;padding:0.75rem;background:var(--off-white);border-radius:var(--radius-md);font-size:0.78rem;color:var(--text-secondary);">
+      💡 이미지는 브라우저 세션에 저장됩니다. 영구 저장을 위해 실제 서버 연동이 필요합니다.
+    </div>
+  </div>
+
+  <!-- TAB: 후기 -->
+  <div class="admin-tab-content" id="tab-reviews">
+    <div class="field-section-title">⭐ 고객 후기 관리</div>
+    <div id="reviews-admin-list"></div>
+    <button class="add-btn" onclick="addReview()">+ 후기 추가</button>
+    <button class="save-btn" onclick="saveReviews()" style="margin-top:1rem;">💾 후기 저장</button>
+    <div class="save-toast" id="toast-reviews">✅ 저장되었습니다!</div>
+  </div>
+
+  <!-- TAB: 블로그 -->
+  <div class="admin-tab-content" id="tab-blog">
+    <div class="field-section-title">📝 블로그 글 관리</div>
+    <div id="blog-admin-list"></div>
+    <button class="add-btn" onclick="addBlog()">+ 블로그 글 추가</button>
+    <button class="save-btn" onclick="saveBlog()" style="margin-top:1rem;">💾 블로그 저장</button>
+    <div class="save-toast" id="toast-blog">✅ 저장되었습니다!</div>
+  </div>
+
+  <!-- TAB: 연락처 -->
+  <div class="admin-tab-content" id="tab-contact">
+    <div class="field-section-title">📞 연락처 및 위치</div>
+    <div class="field-group">
+      <label class="field-label">전화번호</label>
+      <input class="field-input" id="f-phone" value="010-0000-0000">
+    </div>
+    <div class="field-group">
+      <label class="field-label">카카오톡 ID</label>
+      <input class="field-input" id="f-kakao" value="@이도현도수치료">
+    </div>
+    <div class="field-group">
+      <label class="field-label">카카오톡 오픈채팅 URL</label>
+      <input class="field-input" id="f-kakao-url" value="https://open.kakao.com/">
+    </div>
+    <div class="field-group">
+      <label class="field-label">네이버 예약 URL</label>
+      <input class="field-input" id="f-naver-url" value="https://booking.naver.com/">
+    </div>
+    <div class="field-section-title">📍 위치</div>
+    <div class="field-group">
+      <label class="field-label">주소</label>
+      <textarea class="field-input" id="f-address" rows="2">서울특별시 OO구 OO동 OO빌딩 O층</textarea>
+    </div>
+    <div class="field-group">
+      <label class="field-label">지하철 안내</label>
+      <input class="field-input" id="f-subway" value="OO역 O번 출구에서 도보 3분">
+    </div>
+    <div class="field-section-title">🕐 운영 시간</div>
+    <div class="field-group">
+      <label class="field-label">평일</label>
+      <input class="field-input" id="f-hours-weekday" value="09:00 – 19:00">
+    </div>
+    <div class="field-group">
+      <label class="field-label">토요일</label>
+      <input class="field-input" id="f-hours-sat" value="09:00 – 15:00">
+    </div>
+    <div class="field-group">
+      <label class="field-label">일요일/공휴일</label>
+      <input class="field-input" id="f-hours-sun" value="휴진">
+    </div>
+    <div class="field-group">
+      <label class="field-label">주차 안내</label>
+      <input class="field-input" id="f-parking" value="건물 내 주차장 이용 가능 (1시간 무료 제공)">
+    </div>
+    <button class="save-btn" onclick="saveContact()">💾 연락처/위치 저장</button>
+    <div class="save-toast" id="toast-contact">✅ 저장되었습니다!</div>
+    <button class="logout-btn" onclick="doLogout()">🚪 관리자 로그아웃</button>
+  </div>
+</div>
+
+<script>
+/* ══════════════════════════════
+   STORAGE HELPERS (localStorage)
+══════════════════════════════ */
+const STORE = 'dohyun_admin_data';
+function loadData() {
+  try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch(e){ return {}; }
+}
+function saveData(patch) {
+  const d = loadData();
+  Object.assign(d, patch);
+  localStorage.setItem(STORE, JSON.stringify(d));
+}
+
+/* ══════════════════════════════
+   ADMIN AUTH
+══════════════════════════════ */
+const ADMIN_PW = '12345678';
+let adminLoggedIn = false;
+
+function openAdminLogin() {
+  document.getElementById('adminOverlay').classList.add('open');
+  setTimeout(() => document.getElementById('adminPwInput').focus(), 100);
+}
+function closeAdminLogin() {
+  document.getElementById('adminOverlay').classList.remove('open');
+  document.getElementById('adminPwInput').value = '';
+  document.getElementById('adminError').style.display = 'none';
+}
+function doAdminLogin() {
+  const pw = document.getElementById('adminPwInput').value;
+  if (pw === ADMIN_PW) {
+    adminLoggedIn = true;
+    closeAdminLogin();
+    openAdminPanel();
+  } else {
+    document.getElementById('adminError').style.display = 'block';
+    document.getElementById('adminPwInput').value = '';
+    document.getElementById('adminPwInput').focus();
+  }
+}
+function doLogout() {
+  adminLoggedIn = false;
+  closeAdminPanel();
+}
+
+/* ══════════════════════════════
+   ADMIN PANEL
+══════════════════════════════ */
+function openAdminPanel() {
+  const panel = document.getElementById('adminPanel');
+  panel.classList.add('open');
+  document.getElementById('adminModeBar').classList.add('active');
+  loadAllFieldsFromStorage();
+  renderCertsAdmin();
+  renderReviewsAdmin();
+  renderBlogAdmin();
+}
+function closeAdminPanel() {
+  document.getElementById('adminPanel').classList.remove('open');
+  document.getElementById('adminModeBar').classList.remove('active');
+}
+
+function switchTab(id) {
+  document.querySelectorAll('.admin-tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.admin-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+/* ══════════════════════════════
+   LOAD SAVED DATA → FIELDS
+══════════════════════════════ */
+function loadAllFieldsFromStorage() {
+  const d = loadData();
+  if (d.badge) setV('f-badge', d.badge);
+  if (d.h1line1) setV('f-h1-line1', d.h1line1);
+  if (d.h1strong) setV('f-h1-strong', d.h1strong);
+  if (d.heroSub) setV('f-hero-sub', d.heroSub);
+  if (d.stat1) setV('f-stat1', d.stat1);
+  if (d.stat2) setV('f-stat2', d.stat2);
+  if (d.stat3) setV('f-stat3', d.stat3);
+  if (d.philosophy) setV('f-philosophy', d.philosophy);
+  if (d.specialties) setV('f-specialties', d.specialties);
+  if (d.phone) setV('f-phone', d.phone);
+  if (d.kakaoId) setV('f-kakao', d.kakaoId);
+  if (d.kakaoUrl) setV('f-kakao-url', d.kakaoUrl);
+  if (d.naverUrl) setV('f-naver-url', d.naverUrl);
+  if (d.address) setV('f-address', d.address);
+  if (d.subway) setV('f-subway', d.subway);
+  if (d.hoursWeekday) setV('f-hours-weekday', d.hoursWeekday);
+  if (d.hoursSat) setV('f-hours-sat', d.hoursSat);
+  if (d.hoursSun) setV('f-hours-sun', d.hoursSun);
+  if (d.parking) setV('f-parking', d.parking);
+  // images
+  if (d.heroImg) { const el = document.getElementById('hero-img-target'); if(el) { el.style.backgroundImage = `url(${d.heroImg})`; el.innerHTML = ''; } const prev = document.getElementById('prev-hero'); if(prev){prev.src=d.heroImg;prev.style.display='block';} }
+  if (d.profileImg) { const el = document.getElementById('profile-img-target'); if(el) { el.innerHTML = `<img src="${d.profileImg}" style="width:100%;height:100%;object-fit:cover;">`; } const prev = document.getElementById('prev-profile'); if(prev){prev.src=d.profileImg;prev.style.display='block';} }
+  if (d.galleryImgs) { d.galleryImgs.forEach((src,i) => { if(src) applyGalleryImg(src,i); }); }
+}
+
+function setV(id, val) { const el = document.getElementById(id); if(el) el.value = val; }
+function getV(id) { const el = document.getElementById(id); return el ? el.value.trim() : ''; }
+
+/* ══════════════════════════════
+   SAVE: HERO
+══════════════════════════════ */
+function saveHero() {
+  const badge = getV('f-badge');
+  const h1line1 = getV('f-h1-line1');
+  const h1strong = getV('f-h1-strong');
+  const heroSub = getV('f-hero-sub');
+  const stat1 = getV('f-stat1');
+  const stat2 = getV('f-stat2');
+  const stat3 = getV('f-stat3');
+  saveData({badge, h1line1, h1strong, heroSub, stat1, stat2, stat3});
+  // Apply to DOM
+  const badgeEl = document.querySelector('.hero-badge');
+  if(badgeEl) badgeEl.textContent = badge;
+  const h1 = document.querySelector('.hero-h1');
+  if(h1) h1.innerHTML = `${h1line1}<br><strong>${h1strong.replace(/\n/g,'<br>')}</strong>`;
+  const subEl = document.querySelector('.hero-sub');
+  if(subEl) subEl.innerHTML = heroSub.replace(/\n/g,'<br>');
+  const statNums = document.querySelectorAll('.stat-num');
+  if(statNums[0]) statNums[0].textContent = stat1;
+  if(statNums[1]) statNums[1].textContent = stat2;
+  if(statNums[2]) statNums[2].textContent = stat3;
+  showToast('toast-hero');
+}
+
+/* ══════════════════════════════
+   SAVE: ABOUT
+══════════════════════════════ */
+function saveAbout() {
+  const philosophy = getV('f-philosophy');
+  const specialties = getV('f-specialties');
+  const certs = getCertsFromAdmin();
+  saveData({philosophy, specialties, certs});
+  // Apply philosophy
+  const philEl = document.querySelector('.philosophy-box p');
+  if(philEl) philEl.textContent = philosophy;
+  // Apply specialties
+  const specContainer = document.querySelector('.specialties');
+  if(specContainer) {
+    specContainer.innerHTML = specialties.split(',').map(s => `<span class="specialty-tag">${s.trim()}</span>`).join('');
+  }
+  // Apply certs
+  applyCertsToDom(certs);
+  showToast('toast-about');
+}
+
+/* ══════════════════════════════
+   CERTS ADMIN
+══════════════════════════════ */
+const DEFAULT_CERTS = [
+  {icon:'🏅', text:'물리치료사 국가면허증'},
+  {icon:'🎓', text:'도수치료 전문가 자격증'},
+  {icon:'📜', text:'스포츠재활 전문가 과정 수료'},
+  {icon:'🏥', text:'대학병원 재활센터 8년 경력'},
+];
+function getCertsFromAdmin() {
+  const rows = document.querySelectorAll('.cert-admin-row');
+  return Array.from(rows).map(r => ({
+    icon: r.querySelector('.cert-icon-input').value,
+    text: r.querySelector('.cert-text-input').value
+  }));
+}
+function renderCertsAdmin() {
+  const d = loadData();
+  const list = d.certs || DEFAULT_CERTS;
+  const container = document.getElementById('certs-admin-list');
+  container.innerHTML = '';
+  list.forEach((c, i) => {
+    const div = document.createElement('div');
+    div.className = 'review-admin-card cert-admin-row';
+    div.style.padding = '8px 10px';
+    div.innerHTML = `<div style="display:flex;gap:6px;align-items:center;margin-bottom:0;">
+      <input class="field-input cert-icon-input" value="${c.icon}" style="width:50px;text-align:center;">
+      <input class="field-input cert-text-input" value="${c.text}" style="flex:1;">
+      <button class="del-btn" onclick="deleteCert(this)" style="position:static;float:none;">✕</button>
+    </div>`;
+    container.appendChild(div);
+  });
+}
+function addCert() {
+  const container = document.getElementById('certs-admin-list');
+  const div = document.createElement('div');
+  div.className = 'review-admin-card cert-admin-row';
+  div.style.padding = '8px 10px';
+  div.innerHTML = `<div style="display:flex;gap:6px;align-items:center;">
+    <input class="field-input cert-icon-input" value="🏅" style="width:50px;text-align:center;">
+    <input class="field-input cert-text-input" value="새 자격증/경력" style="flex:1;">
+    <button class="del-btn" onclick="deleteCert(this)" style="position:static;float:none;">✕</button>
+  </div>`;
+  container.appendChild(div);
+}
+function deleteCert(btn) { btn.closest('.cert-admin-row').remove(); }
+function applyCertsToDom(certs) {
+  const list = document.querySelector('.certs-list');
+  if(!list) return;
+  list.innerHTML = certs.map(c => `<div class="cert-item"><span class="cert-icon">${c.icon}</span><span class="cert-text">${c.text}</span></div>`).join('');
+}
+
+/* ══════════════════════════════
+   REVIEWS ADMIN
+══════════════════════════════ */
+const DEFAULT_REVIEWS = [
+  {stars:5, text:'"3년 동안 고생하던 거북목과 만성 두통이 5회 치료 만에 확연히 줄었어요."', name:'김○○ 님', meta:'거북목 · 3회기 완료'},
+  {stars:5, text:'"마라톤 중 부상으로 무릎을 다쳤는데, 3개월 만에 다시 완주할 수 있게 됐습니다!"', name:'이○○ 님', meta:'스포츠재활 · 무릎 부상'},
+  {stars:5, text:'"출산 후 골반이 틀어져 걷는 것도 힘들었는데, 덕분에 일상이 돌아왔어요."', name:'박○○ 님', meta:'골반 교정 · 산후 재활'},
+  {stars:5, text:'"치료 후 자세 교정 운동도 알려주셔서 지금은 혼자서도 관리할 수 있게 됐습니다."', name:'최○○ 님', meta:'허리 통증 · 체형 교정'},
+  {stars:5, text:'"라운드숄더가 심해서 어깨가 항상 뭉쳐있었는데, 치료 받은 날은 날아갈 것 같이 가벼웠어요."', name:'정○○ 님', meta:'라운드숄더 · 어깨 통증'},
+  {stars:5, text:'"치료 전 충분히 상담해주시고, 치료 효과도 확실하고 공간도 청결해서 계속 방문할 것 같아요."', name:'강○○ 님', meta:'전체 체형 교정'},
+];
+function renderReviewsAdmin() {
+  const d = loadData();
+  const reviews = d.reviews || DEFAULT_REVIEWS;
+  const container = document.getElementById('reviews-admin-list');
+  container.innerHTML = '';
+  reviews.forEach((r, i) => {
+    const div = document.createElement('div');
+    div.className = 'review-admin-card';
+    div.dataset.idx = i;
+    div.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+      <span style="font-size:0.75rem;font-weight:600;color:var(--navy);">후기 #${i+1}</span>
+      <button class="del-btn" onclick="deleteReview(${i})">✕ 삭제</button>
+    </div>
+    <input class="field-input" placeholder="이름" value="${r.name}" data-field="name" style="margin-bottom:5px;">
+    <input class="field-input" placeholder="메타 (예: 거북목 · 3회기)" value="${r.meta}" data-field="meta" style="margin-bottom:5px;">
+    <textarea class="field-input" placeholder="후기 내용" rows="3" data-field="text">${r.text}</textarea>`;
+    container.appendChild(div);
+  });
+}
+function addReview() {
+  const d = loadData();
+  const reviews = d.reviews || [...DEFAULT_REVIEWS];
+  reviews.push({stars:5, text:'"새로운 후기를 입력하세요."', name:'OOO 님', meta:'치료 분야'});
+  saveData({reviews});
+  renderReviewsAdmin();
+}
+function deleteReview(idx) {
+  const d = loadData();
+  const reviews = d.reviews || [...DEFAULT_REVIEWS];
+  reviews.splice(idx,1);
+  saveData({reviews});
+  renderReviewsAdmin();
+}
+function saveReviews() {
+  const cards = document.querySelectorAll('#reviews-admin-list .review-admin-card');
+  const reviews = Array.from(cards).map(card => ({
+    stars: 5,
+    name: card.querySelector('[data-field="name"]').value,
+    meta: card.querySelector('[data-field="meta"]').value,
+    text: card.querySelector('[data-field="text"]').value,
+  }));
+  saveData({reviews});
+  applyReviewsToDom(reviews);
+  showToast('toast-reviews');
+}
+function applyReviewsToDom(reviews) {
+  const grid = document.querySelector('.reviews-scroll');
+  if(!grid) return;
+  const delays = ['fade-in-delay-1','fade-in-delay-2','fade-in-delay-3'];
+  grid.innerHTML = reviews.map((r,i) => `
+    <div class="review-card fade-in visible ${delays[i%3]}">
+      <div class="review-stars">${'★'.repeat(r.stars)}</div>
+      <p class="review-text">${r.text}</p>
+      <div class="review-author">
+        <div class="review-avatar">${r.name.charAt(0)}</div>
+        <div><div class="review-name">${r.name}</div><div class="review-meta">${r.meta}</div></div>
+      </div>
+    </div>`).join('');
+}
+
+/* ══════════════════════════════
+   BLOG ADMIN
+══════════════════════════════ */
+const DEFAULT_BLOGS = [
+  {category:'체형 교정', title:'거북목, 스트레칭만으로 고칠 수 있을까? 도수치료가 필요한 순간', date:'2025. 05. 10', icon:'🦒'},
+  {category:'허리 통증', title:'앉아서 일하는 직장인을 위한 허리 통증 예방 5가지 습관', date:'2025. 05. 03', icon:'🔴'},
+  {category:'스포츠 재활', title:'운동 후 근육통과 부상 통증, 어떻게 구분하나요?', date:'2025. 04. 28', icon:'🏃'},
+];
+function renderBlogAdmin() {
+  const d = loadData();
+  const blogs = d.blogs || DEFAULT_BLOGS;
+  const container = document.getElementById('blog-admin-list');
+  container.innerHTML = '';
+  blogs.forEach((b, i) => {
+    const div = document.createElement('div');
+    div.className = 'blog-admin-card';
+    div.innerHTML = `<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+      <span style="font-size:0.75rem;font-weight:600;color:var(--navy);">글 #${i+1}</span>
+      <button class="del-btn" onclick="deleteBlog(${i})">✕ 삭제</button>
+    </div>
+    <input class="field-input" placeholder="카테고리" value="${b.category}" data-field="category" style="margin-bottom:5px;">
+    <input class="field-input" placeholder="아이콘 이모지" value="${b.icon}" data-field="icon" style="margin-bottom:5px;">
+    <input class="field-input" placeholder="제목" value="${b.title}" data-field="title" style="margin-bottom:5px;">
+    <input class="field-input" placeholder="날짜 (예: 2025. 05. 10)" value="${b.date}" data-field="date">`;
+    container.appendChild(div);
+  });
+}
+function addBlog() {
+  const d = loadData();
+  const blogs = d.blogs || [...DEFAULT_BLOGS];
+  blogs.unshift({category:'건강 정보', title:'새 블로그 글 제목을 입력하세요', date:'2025. 05. 17', icon:'📄'});
+  saveData({blogs});
+  renderBlogAdmin();
+}
+function deleteBlog(idx) {
+  const d = loadData();
+  const blogs = d.blogs || [...DEFAULT_BLOGS];
+  blogs.splice(idx,1);
+  saveData({blogs});
+  renderBlogAdmin();
+}
+function saveBlog() {
+  const cards = document.querySelectorAll('#blog-admin-list .blog-admin-card');
+  const blogs = Array.from(cards).map(card => ({
+    category: card.querySelector('[data-field="category"]').value,
+    icon: card.querySelector('[data-field="icon"]').value,
+    title: card.querySelector('[data-field="title"]').value,
+    date: card.querySelector('[data-field="date"]').value,
+  }));
+  saveData({blogs});
+  applyBlogToDom(blogs);
+  showToast('toast-blog');
+}
+function applyBlogToDom(blogs) {
+  const grid = document.querySelector('.blog-grid');
+  if(!grid) return;
+  const delays = ['fade-in-delay-1','fade-in-delay-2','fade-in-delay-3'];
+  grid.innerHTML = blogs.map((b,i) => `
+    <a class="blog-card fade-in visible ${delays[i%3]}" href="#" onclick="return false;">
+      <div class="blog-thumb">${b.icon}</div>
+      <div class="blog-content">
+        <div class="blog-category">${b.category}</div>
+        <div class="blog-title">${b.title}</div>
+        <div class="blog-date">${b.date}</div>
+      </div>
+    </a>`).join('');
+}
+
+/* ══════════════════════════════
+   SAVE: CONTACT
+══════════════════════════════ */
+function saveContact() {
+  const phone = getV('f-phone');
+  const kakaoId = getV('f-kakao');
+  const kakaoUrl = getV('f-kakao-url');
+  const naverUrl = getV('f-naver-url');
+  const address = getV('f-address');
+  const subway = getV('f-subway');
+  const hoursWeekday = getV('f-hours-weekday');
+  const hoursSat = getV('f-hours-sat');
+  const hoursSun = getV('f-hours-sun');
+  const parking = getV('f-parking');
+  saveData({phone, kakaoId, kakaoUrl, naverUrl, address, subway, hoursWeekday, hoursSat, hoursSun, parking});
+  // Apply to DOM
+  document.querySelectorAll('.contact-info-value').forEach((el,i) => {
+    if(i===0) el.textContent = phone;
+    if(i===1) el.textContent = kakaoId;
+    if(i===2) el.textContent = '평일 09:00 – 19:00';
+  });
+  document.querySelectorAll('.kakao-link').forEach(a => a.href = kakaoUrl);
+  document.querySelectorAll('.naver-link').forEach(a => a.href = naverUrl);
+  document.querySelectorAll('.phone-link').forEach(a => a.href = `tel:${phone}`);
+  const addrEl = document.querySelector('.info-value');
+  if(addrEl) addrEl.innerHTML = `${address}<br><span style="color:var(--gray-400);font-size:0.82rem;">${subway}</span>`;
+  // Hours table
+  const tds = document.querySelectorAll('.hours-table td');
+  if(tds[1]) tds[1].textContent = hoursWeekday;
+  if(tds[3]) tds[3].textContent = hoursSat;
+  if(tds[5]) tds[5].textContent = hoursSun;
+  const parkEl = document.querySelector('.parking-note');
+  if(parkEl) parkEl.innerHTML = `🚗 ${parking}`;
+  showToast('toast-contact');
+}
+
+/* ══════════════════════════════
+   IMAGE UPLOAD
+══════════════════════════════ */
+function triggerUpload(id) {
+  const el = document.getElementById(id);
+  if(el) el.click();
+}
+function handleImgUpload(input, targetId, previewId) {
+  const file = input.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const src = e.target.result;
+    // Show preview in panel
+    const prev = document.getElementById(previewId);
+    if(prev) { prev.src = src; prev.style.display = 'block'; }
+    // Apply to page
+    if(targetId === 'hero-img') {
+      const heroRight = document.querySelector('.hero-right');
+      if(heroRight) {
+        heroRight.style.backgroundImage = `url(${src})`;
+        heroRight.style.backgroundSize = 'cover';
+        heroRight.style.backgroundPosition = 'center';
+        const placeholder = heroRight.querySelector('div > div');
+        if(placeholder) placeholder.style.opacity = '0';
+      }
+      saveData({heroImg: src});
+    }
+    if(targetId === 'profile-img') {
+      const profileWrap = document.querySelector('.about-img-placeholder');
+      if(profileWrap) {
+        profileWrap.innerHTML = `<img src="${src}" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md);">`;
+        profileWrap.className = 'about-img-placeholder';
+        profileWrap.style.background = 'none';
+        profileWrap.style.display = 'block';
+      }
+      saveData({profileImg: src});
+    }
+  };
+  reader.readAsDataURL(file);
+}
+const galleryImgsState = [];
+function handleGalleryUpload(input, idx) {
+  const file = input.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = function(e) {
+    const src = e.target.result;
+    galleryImgsState[idx] = src;
+    applyGalleryImg(src, idx);
+    // Preview in panel
+    const prev = document.getElementById(`gp-${idx}`);
+    if(prev) { prev.src = src; prev.style.display = 'block'; }
+    saveData({galleryImgs: galleryImgsState});
+  };
+  reader.readAsDataURL(file);
+}
+function applyGalleryImg(src, idx) {
+  const items = document.querySelectorAll('.gallery-item');
+  if(items[idx]) {
+    const ph = items[idx].querySelector('.gallery-placeholder');
+    if(ph) {
+      ph.innerHTML = `<img src="${src}" style="width:100%;height:100%;object-fit:cover;">`;
+    }
+  }
+  galleryImgsState[idx] = src;
+  const prev = document.getElementById(`gp-${idx}`);
+  if(prev) { prev.src = src; prev.style.display = 'block'; }
+}
+
+/* ══════════════════════════════
+   TOAST
+══════════════════════════════ */
+function showToast(id) {
+  const el = document.getElementById(id);
+  if(!el) return;
+  el.style.display = 'block';
+  setTimeout(() => { el.style.display = 'none'; }, 2500);
+}
+
+/* ══════════════════════════════
+   APPLY SAVED DATA ON PAGE LOAD
+══════════════════════════════ */
+function applyStoredData() {
+  const d = loadData();
+  if(d.badge) { const el = document.querySelector('.hero-badge'); if(el) el.textContent = d.badge; }
+  if(d.h1line1 || d.h1strong) {
+    const h1 = document.querySelector('.hero-h1');
+    if(h1) h1.innerHTML = `${d.h1line1||'당신의 몸이'}<br><strong>${(d.h1strong||'회복되는 것을 넘어\n더 강해집니다').replace(/\n/g,'<br>')}</strong>`;
+  }
+  if(d.heroSub) { const el = document.querySelector('.hero-sub'); if(el) el.innerHTML = d.heroSub.replace(/\n/g,'<br>'); }
+  if(d.stat1||d.stat2||d.stat3) {
+    const nums = document.querySelectorAll('.stat-num');
+    if(d.stat1&&nums[0]) nums[0].textContent = d.stat1;
+    if(d.stat2&&nums[1]) nums[1].textContent = d.stat2;
+    if(d.stat3&&nums[2]) nums[2].textContent = d.stat3;
+  }
+  if(d.philosophy) { const el = document.querySelector('.philosophy-box p'); if(el) el.textContent = d.philosophy; }
+  if(d.specialties) {
+    const el = document.querySelector('.specialties');
+    if(el) el.innerHTML = d.specialties.split(',').map(s=>`<span class="specialty-tag">${s.trim()}</span>`).join('');
+  }
+  if(d.certs) applyCertsToDom(d.certs);
+  if(d.reviews) applyReviewsToDom(d.reviews);
+  if(d.blogs) applyBlogToDom(d.blogs);
+  if(d.heroImg) {
+    const heroRight = document.querySelector('.hero-right');
+    if(heroRight) { heroRight.style.backgroundImage=`url(${d.heroImg})`; heroRight.style.backgroundSize='cover'; heroRight.style.backgroundPosition='center'; const ph=heroRight.querySelector('div > div'); if(ph) ph.style.opacity='0'; }
+  }
+  if(d.profileImg) {
+    const pw = document.querySelector('.about-img-placeholder');
+    if(pw) { pw.innerHTML=`<img src="${d.profileImg}" style="width:100%;height:100%;object-fit:cover;border-radius:var(--radius-md);">`; pw.style.background='none'; pw.style.display='block'; }
+  }
+  if(d.galleryImgs) d.galleryImgs.forEach((src,i) => { if(src) applyGalleryImg(src,i); });
+}
+
+/* ══════════════════════════════
+   NAV SCROLL
+══════════════════════════════ */
+const nav = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+/* ══════════════════════════════
+   HAMBURGER
+══════════════════════════════ */
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+hamburger.addEventListener('click', () => { mobileMenu.classList.toggle('open'); });
+function closeMobile() { mobileMenu.classList.remove('open'); }
+
+/* ══════════════════════════════
+   SCROLL FADE-IN
+══════════════════════════════ */
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+}, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+/* ══════════════════════════════
+   COUNTER ANIMATION
+══════════════════════════════ */
+function animateCounter(el, target, suffix='') {
+  const duration = 2000;
+  const step = (timestamp) => {
+    if (!step.startTime) step.startTime = timestamp;
+    const progress = Math.min((timestamp - step.startTime) / duration, 1);
+    const eased = 1 - Math.pow(1 - progress, 3);
+    el.textContent = Math.floor(eased * target) + suffix;
+    if (progress < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+const statsObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const d = loadData();
+      const statNums = entry.target.querySelectorAll('.stat-num');
+      // Only animate if default numeric values
+      if(!d.stat1) { const data=[{val:8,suffix:'+'},{val:2000,suffix:'+'},{val:98,suffix:'%'}]; statNums.forEach((el,i)=>{ if(data[i]) animateCounter(el,data[i].val,data[i].suffix); }); }
+      statsObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+const heroStats = document.querySelector('.hero-stats');
+if (heroStats) statsObserver.observe(heroStats);
+
+/* ══════════════════════════════
+   INIT
+══════════════════════════════ */
+applyStoredData();
+</script>
+</body>
+</html>
